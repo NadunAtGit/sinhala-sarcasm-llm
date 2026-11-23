@@ -1,0 +1,11 @@
+id: L6
+name: LLM oracle (L4 + gold sarcasm)
+pipeline: multi_agent
+examples: retrieved
+k: 8                       # follows L3/L4
+max_per_post: 2
+view: comment
+oracle: true               # prompts/oracle_note.md.j2 given to all four calls
+calls_per_item: 4
+research: [RQ3, H4]
+description: L4 with the gold sarcasm label stated in every call. Pairs with E2 (encoder oracle) for H4.

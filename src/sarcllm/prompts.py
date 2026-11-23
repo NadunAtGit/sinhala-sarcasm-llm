@@ -39,9 +39,28 @@ class Prompts:
         path = self.dir / "few_shot.json"
         return json.loads(path.read_text(encoding="utf-8"))["examples"] if path.exists() else []
 
+    # --- single pass (L1, L2, L3, HY3) ---
     def single_pass(self, item: dict, examples: list[dict] = (), note: str | None = None) -> list[dict]:
         user = self.env.get_template("single_pass.md.j2").render(item=item, examples=list(examples), note=note)
         return [{"role": "system", "content": self._system}, {"role": "user", "content": user.strip()}]
+
+    # --- multi-agent (L4, L6, HY1, HY2) ---
+    def agent(self, dimension: str, item: dict, examples: list[dict] = (), note: str | None = None) -> list[dict]:
+        system = self.env.get_template(f"agents/{dimension}.md.j2").render().strip()
+        user = self.env.get_template("agents/user.md.j2").render(item=item, examples=list(examples), note=note)
+        return [{"role": "system", "content": system}, {"role": "user", "content": user.strip()}]
+
+    def agent_repair(self, dimension: str, allowed: str, error: str) -> str:
+        return self.env.get_template("agents/repair.md.j2").render(
+            dimension=dimension, allowed=allowed, error=error[:150]).strip()
+
+    def synthesis(self, item: dict, agents: list[dict], note: str | None = None) -> list[dict]:
+        """agents: [{"dimension": ..., "text": <the agent's JSON reply, or an 'unavailable' note>}]"""
+        user = self.env.get_template("synthesis.md.j2").render(item=item, agents=agents, note=note)
+        return [{"role": "system", "content": self._system}, {"role": "user", "content": user.strip()}]
+
+    def oracle_note(self, is_sarcastic: int) -> str:
+        return self.env.get_template("oracle_note.md.j2").render(is_sarcastic=bool(is_sarcastic)).strip()
 
     def repair(self, error: str) -> str:
         return self.env.get_template("repair.md.j2").render(error=error[:150]).strip()

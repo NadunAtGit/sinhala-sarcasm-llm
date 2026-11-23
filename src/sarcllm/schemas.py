@@ -71,6 +71,25 @@ class AgentOutput(BaseModel):
     confidence: float = Field(ge=0, le=1)
     evidence: str | list[str] = ""
 
+    @field_validator("evidence", mode="before")
+    @classmethod
+    def _ev(cls, v):
+        return "; ".join(map(str, v)) if isinstance(v, list) else ("" if v is None else str(v))
+
+
+AGENT_JUDGEMENTS = {"literal": ("negative", "neutral", "positive"),
+                    "intent": ("negative", "neutral", "positive"),
+                    "incongruity": ("incongruent", "congruent")}
+_INCONG = {"incongruent": "incongruent", "incongruous": "incongruent", "incongruity": "incongruent",
+           "clash": "incongruent", "congruent": "congruent", "congruous": "congruent", "no clash": "congruent"}
+
+
+def norm_judgement(dimension: str, v):
+    if not isinstance(v, str):
+        return v
+    s = v.strip().lower()
+    return _INCONG.get(s, s) if dimension == "incongruity" else _SENT.get(s, s)
+
 
 @dataclass
 class ParseResult:
@@ -124,5 +143,15 @@ def parse_final(text: str) -> ParseResult:
     return _parse(text, FinalOutput)
 
 
-def parse_agent(text: str) -> ParseResult:
-    return _parse(text, AgentOutput)
+def parse_agent(text: str, dimension: str) -> ParseResult:
+    """Agent reply for one dimension; judgement must be one of AGENT_JUDGEMENTS[dimension]."""
+    try:
+        d = extract_json(text)
+        d["dimension"] = dimension
+        d["judgement"] = norm_judgement(dimension, d.get("judgement"))
+        obj = AgentOutput.model_validate(d)
+        if obj.judgement not in AGENT_JUDGEMENTS[dimension]:
+            raise ValueError(f"judgement {obj.judgement!r} not in {AGENT_JUDGEMENTS[dimension]}")
+        return ParseResult(True, obj)
+    except (ValueError, json.JSONDecodeError, ValidationError) as e:
+        return ParseResult(False, None, f"{type(e).__name__}: {str(e)[:200]}")

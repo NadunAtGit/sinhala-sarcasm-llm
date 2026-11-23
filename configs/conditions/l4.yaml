@@ -1,0 +1,11 @@
+id: L4
+name: Multi-agent (full F3 design)
+pipeline: multi_agent
+examples: retrieved        # same retrieval as L3 (k, view, max_per_post), shared by all three agents
+k: 8                       # [DECISION at pilot] follows L3's k
+max_per_post: 2
+view: comment
+oracle: false
+calls_per_item: 4          # literal + incongruity + intent (parallel) -> synthesis
+research: [RQ1, H3]
+description: Three specialist agents on the same retrieved evidence, then evidence-based synthesis.

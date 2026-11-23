@@ -4,7 +4,6 @@ frozen: false            # runner refuses split=test until this is true (set onl
 generation:
   temperature: 0.0
   max_tokens: 2048       # includes gpt-oss reasoning tokens
-  reasoning_effort: low  # [DECISION at pilot] low vs medium
   json_mode: true
 
 input:

@@ -1,0 +1,5 @@
+{% include "_examples.md.j2" %}
+{% include "_target.md.j2" %}{% if oracle is not none %}{% with sarcastic=oracle %}{% include "oracle_note.md.j2" %}{% endwith %}{% endif %}
+## Your task: SPEAKER INTENT (intended sentiment)
+Decide the writer's intended sentiment towards the subject of the post, following the label definitions exactly (sarcastic praise is usually negative; a sarcastic comment with neutral literal sentiment stays neutral; playful teasing can be positive).
+Return JSON: {"intended_sentiment": "negative|neutral|positive", "confidence": <0-1>, "evidence": [<example ids>], "reason": "<= 40 words"}

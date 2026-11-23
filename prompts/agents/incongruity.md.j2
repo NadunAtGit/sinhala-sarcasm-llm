@@ -1,0 +1,5 @@
+{% include "_examples.md.j2" %}
+{% include "_target.md.j2" %}{% if oracle is not none %}{% with sarcastic=oracle %}{% include "oracle_note.md.j2" %}{% endwith %}{% endif %}
+## Your task: INCONGRUITY (is the comment sarcastic?)
+Decide whether the comment's wording contradicts the situation described in the post or common cultural expectations, i.e. whether it is sarcastic. Use cues such as exaggerated praise, emoji, rhetorical questions and Singlish slang, and compare with the examples.
+Return JSON: {"is_sarcastic": true|false, "confidence": <0-1>, "evidence": [<example ids>], "reason": "<= 40 words"}

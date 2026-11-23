@@ -1,0 +1,6 @@
+,sent_mf1,sent_mf1,acc,acc,sarc_mf1,sarc_mf1,nonsarc_mf1,nonsarc_mf1,penalty,penalty,neg_over_neu,neg_over_neu,neg_over_pos,neg_over_pos,praise_as_pos,praise_as_pos,det_mf1,det_mf1,det_sarc_f1,det_sarc_f1
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,,,,,,,
+exp6_large,0.6461,0.003,0.6865,0.0079,0.4544,0.0155,0.6645,0.0019,0.2101,0.0153,0.438,0.0664,0.6723,0.0564,0.0426,0.0116,,,,
+exp7_large_multitask,0.6501,0.0052,0.6876,0.0065,0.4502,0.016,0.6724,0.0063,0.2222,0.0196,0.438,0.0291,0.6949,0.0147,0.0413,0.0157,0.7547,0.0035,0.6793,0.0018
+exp8_large_hierarchical,0.6483,0.0064,0.6864,0.0083,0.4487,0.01,0.6714,0.0039,0.2227,0.0068,0.439,0.0238,0.6525,0.0587,0.0448,0.0064,0.7473,0.0093,0.681,0.0025

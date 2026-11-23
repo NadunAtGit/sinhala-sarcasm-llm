@@ -1,0 +1,6 @@
+## Annotated examples from the training data (gold labels)
+{% for e in examples -%}
+[{{ e.id }}] script: {{ e.script_label }} | sarcastic: {{ "yes" if (e.is_sarcastic|int) == 1 else "no" }} | intended sentiment: {{ e.sentiment }}
+Post: {{ e.context }}
+Comment: {{ e.text }}
+{% endfor %}

@@ -10,8 +10,8 @@ from ..prompts import Prompts
 from ..schemas import parse_final
 
 
-def _prediction(item_id: str, condition: str, parsed, calls: list[dict], allowed_ids: set[str],
-                retrieved_ids: list[str] | None = None, error: str = "") -> dict:
+def build_prediction(item_id: str, condition: str, parsed, calls: list[dict], allowed_ids: set[str],
+                     retrieved_ids: list[str] | None = None, error: str = "") -> dict:
     last = calls[-1]
     ok = parsed is not None
     ev = list(parsed.evidence_ids) if ok else []
@@ -49,6 +49,6 @@ async def run_item(client, prompts: Prompts, item: dict, *, condition: str, gen:
         if res2.ok:
             res = res2
         else:
-            return _prediction(item["id"], condition, None, calls, allowed, retrieved_ids,
-                               error=f"{res.error} | after repair: {res2.error}")
-    return _prediction(item["id"], condition, res.obj, calls, allowed, retrieved_ids)
+            return build_prediction(item["id"], condition, None, calls, allowed, retrieved_ids,
+                                    error=f"{res.error} | after repair: {res2.error}")
+    return build_prediction(item["id"], condition, res.obj, calls, allowed, retrieved_ids)
