@@ -1,0 +1,3 @@
+unit,n,general mean sim,guided mean sim,shuffled floor,near-verbatim general,near-verbatim guided,guided − general (median),Wilcoxon p (guided > general),verdict
+comment,200,0.249743432966954,0.25539293358112936,0.18786656800966356,0.005,0.005,0.0,0.2998306696667088,no evidence of memorisation
+caption,79,0.21362398726688056,0.21453423326999357,0.17712749194587,0.0,0.0,0.0,0.6051378276109273,no evidence of memorisation
