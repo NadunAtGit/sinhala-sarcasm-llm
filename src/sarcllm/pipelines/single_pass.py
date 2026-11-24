@@ -14,14 +14,17 @@ def build_prediction(item_id: str, condition: str, parsed, calls: list[dict], al
                      retrieved_ids: list[str] | None = None, error: str = "") -> dict:
     last = calls[-1]
     ok = parsed is not None
-    ev = list(parsed.evidence_ids) if ok else []
+    ev = list(parsed.evidence_ids) if ok else []        # already cleaned by schemas.coerce_ids
     return {
         "id": item_id, "condition": condition,
         "is_sarcastic_pred": int(parsed.is_sarcastic) if ok else None,
         "sentiment_pred": parsed.intended_sentiment if ok else None,
         "literal_sentiment_pred": parsed.literal_sentiment if ok else None,
         "rationale": parsed.rationale if ok else "",
-        "evidence_ids": ev, "evidence_valid": all(e in allowed_ids for e in ev),
+        # evidence_valid: every cited id was shown (vacuously True when nothing is cited);
+        # n_evidence: how many ids were cited -> evidence_rate = share of answers with n_evidence > 0
+        "evidence_ids": ev, "n_evidence": len(ev),
+        "evidence_valid": all(e in {a.upper() for a in allowed_ids} for e in ev),
         "retrieved_ids": retrieved_ids or [],
         "parse_ok": ok, "parse_error": error,
         "n_calls": len(calls), "n_paid_calls": sum(not c["cache_hit"] for c in calls),

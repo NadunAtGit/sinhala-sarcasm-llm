@@ -1,0 +1,14 @@
+condition,items,parse_rate,finish_length,evidence_rate,evidence_valid,train_only_retrieval,model_ok,usd/item
+L1,300,1.0,0,0.0067,0.0,True,True,0.0001
+L2,300,1.0,0,1.0,1.0,True,True,0.0003
+L3_k4,300,1.0,0,1.0,0.9967,True,True,0.0003
+L3_k8,300,1.0,0,1.0,0.99,True,True,0.0005
+L4_k4,300,1.0,0,1.0,1.0,True,True,0.0013
+L4_k8,300,1.0,0,1.0,0.9933,True,True,0.0021
+L6_k8,300,1.0,0,1.0,0.9967,True,True,0.0021
+HY1 s42,151,1.0,0,1.0,0.9934,True,True,0.0019
+HY1 s43,167,1.0,0,1.0,1.0,True,True,0.0003
+HY1 s44,162,1.0,0,1.0,1.0,True,True,0.0001
+HY3 s42,151,1.0,0,1.0,1.0,True,True,0.0005
+HY3 s43,167,1.0,0,1.0,1.0,True,True,0.0001
+HY3 s44,162,1.0,0,1.0,1.0,True,True,0.0

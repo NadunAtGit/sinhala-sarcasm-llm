@@ -20,6 +20,38 @@ _TRUE = {"true", "yes", "1", "sarcastic", "y"}
 _FALSE = {"false", "no", "0", "non-sarcastic", "not sarcastic", "non_sarcastic", "n"}
 
 
+_ID_CHARS = re.compile(r"[^A-Za-z0-9]")
+
+
+def coerce_ids(x) -> list[str]:
+    """evidence_ids as a clean list of ids (2026-11-24 format fix).
+
+    Accepts a list, a JSON-list string ('[]', '["P1C2"]'), nested lists, or 'P1C2, P3C4'.
+    The model sometimes writes an empty list as the string "[]"; before this fix that string
+    was stored as a cited id and counted as an invalid citation.
+    """
+    if x is None:
+        return []
+    items = x if isinstance(x, (list, tuple)) else [x]
+    out: list[str] = []
+    for it in items:
+        if isinstance(it, (list, tuple)):
+            out += coerce_ids(list(it))
+            continue
+        s = str(it).strip()
+        if s.startswith("["):
+            try:
+                out += coerce_ids(json.loads(s))
+                continue
+            except json.JSONDecodeError:
+                s = s.strip("[]")
+        for t in re.split(r"[,;\s]+", s):
+            t = _ID_CHARS.sub("", t).upper()
+            if t:
+                out.append(t)
+    return out
+
+
 def norm_sentiment(v):
     if isinstance(v, str) and v.strip().lower() in _SENT:
         return _SENT[v.strip().lower()]
@@ -60,9 +92,7 @@ class FinalOutput(BaseModel):
     @field_validator("evidence_ids", mode="before")
     @classmethod
     def _ids(cls, v):
-        if v is None:
-            return []
-        return [str(x) for x in v] if isinstance(v, list) else [str(v)]
+        return coerce_ids(v)
 
 
 class AgentOutput(BaseModel):

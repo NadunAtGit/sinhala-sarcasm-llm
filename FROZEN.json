@@ -1,0 +1,115 @@
+{
+  "frozen": true,
+  "date": "2026-11-24T22:55",
+  "git_commit_at_freeze": "66dd354214256c9bf3fa488fc40af2c7a41e84bd",
+  "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+  "base_url": "https://api.deepinfra.com/v1/openai",
+  "generation": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "json_mode": true
+  },
+  "prompt_version": "35374b1317dc",
+  "multi_agent_version": "38a8806d7143",
+  "hybrid_version": "41ae8564a50a",
+  "retrieval": {
+    "view": "comment",
+    "k": 8,
+    "max_per_post": 2,
+    "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "few_shot_ids": [
+    "P545C40",
+    "P358C57",
+    "P742C43",
+    "P39C71",
+    "P532C23",
+    "P755C12"
+  ],
+  "detector": "exp7_large_multitask",
+  "detector_seeds": [
+    42,
+    43,
+    44
+  ],
+  "conditions": {
+    "llm_alone": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6"
+    ],
+    "hybrid": [
+      "HY1",
+      "HY3"
+    ],
+    "composite": [
+      "HYo"
+    ],
+    "ablation": [
+      "A1"
+    ],
+    "dropped": {
+      "HY2": "no detector probabilities",
+      "L5": "no glossary built"
+    }
+  },
+  "eval_set": {
+    "llm_alone": "full",
+    "n": 6875,
+    "ids_file": "data/processed/test.jsonl",
+    "hybrid": "full (6,875)",
+    "L6": "2,277 gold-sarcastic test rows (addendum I)"
+  },
+  "noninferiority_margin_H2": -0.01,
+  "h4": {
+    "primary": "(L6 - L4) - (E2 - E3), E2 = exp9_large_oracle, E3 = exp8_large_hierarchical",
+    "secondary": "(L6 - L4) - (E2 - E1), E1 = exp6_large",
+    "subset": "2,277 gold-sarcastic test rows"
+  },
+  "a1": "L4 with the caption removed from the target and every retrieved example; 2,277 gold-sarcastic test rows",
+  "evidence_reporting": {
+    "evidence_rate": "share of answers citing >= 1 example",
+    "evidence_valid": "among citing answers, share whose cited ids were all shown"
+  },
+  "rules_files": {
+    "pilot_rules": "results/pilot_rules.md",
+    "addendum": "results/pilot_rules_addendum_2026-11-24.md",
+    "addendum_sha256_16": "72f97505eb244639"
+  },
+  "pilot": {
+    "set": "data/eval_sets/pilot_val_300.txt",
+    "run_set_name": "pilot300",
+    "spend_usd": 2.582,
+    "L4_sarc_mf1_k4": 0.26086263254404846,
+    "L4_sarc_mf1_k8": 0.33510744627686156,
+    "nondeterminism_L4": 1.0,
+    "nondeterminism_L3": 0.98
+  },
+  "projected_test_cost_usd": 41.44,
+  "main_budget_usd": 42.0,
+  "prediction_files_sha256_16": {
+    "exp1_baseline_s42_test_preds.csv": "9360ef7967a7f309",
+    "exp1_baseline_s43_test_preds.csv": "0e919dbb59e01f5b",
+    "exp1_baseline_s44_test_preds.csv": "a681c04815d1163f",
+    "exp2_multitask_s42_test_preds.csv": "59b57b183d16af48",
+    "exp2_multitask_s43_test_preds.csv": "8be65f634eb8ce8e",
+    "exp2_multitask_s44_test_preds.csv": "fde91ffa220f88bf",
+    "exp5_hierarchical_s42_test_preds.csv": "aebe5b2c1ab4ca8b",
+    "exp5_hierarchical_s43_test_preds.csv": "f600893001366f19",
+    "exp5_hierarchical_s44_test_preds.csv": "f20333f2c58e9fff",
+    "exp6_large_s42_test_preds.csv": "fc5cc108b79d1ecb",
+    "exp6_large_s43_test_preds.csv": "4d5ee5b5933a58ad",
+    "exp6_large_s44_test_preds.csv": "5ce1b7d4a137a6ef",
+    "exp7_large_multitask_s42_test_preds.csv": "2a1f2f3b62572b35",
+    "exp7_large_multitask_s43_test_preds.csv": "c2d3b8a5ea136e7c",
+    "exp7_large_multitask_s44_test_preds.csv": "5d8eb285367007ce",
+    "exp8_large_hierarchical_s42_test_preds.csv": "b01a5f00a0e8be2c",
+    "exp8_large_hierarchical_s43_test_preds.csv": "b3345dd46d1d65c9",
+    "exp8_large_hierarchical_s44_test_preds.csv": "2795c5efffb2ca37",
+    "exp9_large_oracle_s42_test_preds.csv": "133c76d63d9c4a96",
+    "exp9_large_oracle_s43_test_preds.csv": "cc92c2a45cef1289",
+    "exp9_large_oracle_s44_test_preds.csv": "30efdf93d43d2356"
+  }
+}
