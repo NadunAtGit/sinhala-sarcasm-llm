@@ -17,3 +17,6 @@ runs/
 
 runs/
 data/embeddings/
+# LLM response caches (contain corpus text)
+data/cache/
+cache/
