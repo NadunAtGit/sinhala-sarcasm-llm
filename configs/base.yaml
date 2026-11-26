@@ -1,5 +1,5 @@
 # Shared settings for every LLM condition. Frozen (by git tag) at Gate G1.
-frozen: false            # runner refuses split=test until this is true (set only at Gate G1)
+frozen: true            # runner refuses split=test until this is true (set only at Gate G1)
 
 generation:
   temperature: 0.0
