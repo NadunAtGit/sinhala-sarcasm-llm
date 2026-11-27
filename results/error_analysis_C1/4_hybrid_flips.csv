@@ -1,0 +1,13 @@
+hybrid,routed group,n,changed,wrong→right,right→wrong,wrong→wrong,changed to Negative,net (wrong→right − right→wrong)
+HY1 s42,true sarcastic (routed correctly),77,29,10,15,4,16,-5
+HY1 s42,false positive (not sarcastic),38,10,0,8,2,7,-8
+HY1 s43,true sarcastic (routed correctly),73,21,5,12,4,9,-7
+HY1 s43,false positive (not sarcastic),48,16,3,11,2,10,-8
+HY1 s44,true sarcastic (routed correctly),72,25,8,12,5,12,-4
+HY1 s44,false positive (not sarcastic),46,11,1,8,2,7,-7
+HY3 s42,true sarcastic (routed correctly),77,21,9,7,5,17,2
+HY3 s42,false positive (not sarcastic),38,11,0,8,3,8,-8
+HY3 s43,true sarcastic (routed correctly),73,14,5,5,4,11,0
+HY3 s43,false positive (not sarcastic),48,16,1,12,3,10,-11
+HY3 s44,true sarcastic (routed correctly),72,19,9,6,4,15,3
+HY3 s44,false positive (not sarcastic),46,14,0,9,5,8,-9
