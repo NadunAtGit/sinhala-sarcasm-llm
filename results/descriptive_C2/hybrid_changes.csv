@@ -1,0 +1,25 @@
+hybrid,seed,group,routed,wrong_to_right,right_to_wrong,net,changed_to_negative,changed
+HY1,42,true sarcastic,279,28,44,-16,49,89
+HY1,42,false positive,109,5,17,-12,17,27
+HY3,42,true sarcastic,279,28,33,-5,54,76
+HY3,42,false positive,109,5,18,-13,20,29
+HY1B,42,true sarcastic,279,24,44,-20,54,88
+HY1B,42,false positive,109,4,18,-14,19,27
+HY1C,42,true sarcastic,279,35,43,-8,54,89
+HY1C,42,false positive,109,5,18,-13,19,30
+HY1,43,true sarcastic,281,28,45,-17,51,92
+HY1,43,false positive,134,6,30,-24,28,40
+HY3,43,true sarcastic,281,27,36,-9,60,79
+HY3,43,false positive,134,4,31,-27,29,41
+HY1B,43,true sarcastic,281,21,43,-22,54,88
+HY1B,43,false positive,134,6,34,-28,32,43
+HY1C,43,true sarcastic,281,37,46,-9,62,100
+HY1C,43,false positive,134,6,31,-25,31,43
+HY1,44,true sarcastic,278,35,47,-12,56,97
+HY1,44,false positive,117,5,23,-18,21,32
+HY3,44,true sarcastic,278,36,38,-2,65,86
+HY3,44,false positive,117,3,21,-18,20,30
+HY1B,44,true sarcastic,278,30,47,-17,63,98
+HY1B,44,false positive,117,5,22,-17,24,32
+HY1C,44,true sarcastic,278,40,45,-5,65,101
+HY1C,44,false positive,117,5,24,-19,22,36

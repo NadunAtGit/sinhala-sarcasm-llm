@@ -1,0 +1,17 @@
+system,subset,n,negative
+L4,"sarcastic Neu+Pos, own sarcasm call = 1",192,161
+L4,"sarcastic Neu+Pos, own sarcasm call = 0",46,17
+L4,"gold-sarcastic, own call sarcastic, literal Positive",187,175
+L4,"sarcastic Neu+Pos, own call sarcastic, literal Positive",107,97
+L4B,"sarcastic Neu+Pos, own sarcasm call = 1",197,168
+L4B,"sarcastic Neu+Pos, own sarcasm call = 0",41,10
+L4B,"gold-sarcastic, own call sarcastic, literal Positive",162,155
+L4B,"sarcastic Neu+Pos, own call sarcastic, literal Positive",90,85
+L4C,"sarcastic Neu+Pos, own sarcasm call = 1",196,167
+L4C,"sarcastic Neu+Pos, own sarcasm call = 0",42,10
+L4C,"gold-sarcastic, own call sarcastic, literal Positive",157,152
+L4C,"sarcastic Neu+Pos, own call sarcastic, literal Positive",92,89
+L6,"sarcastic Neu+Pos, own sarcasm call = 1",238,204
+L6,"sarcastic Neu+Pos, own sarcasm call = 0",0,0
+L6,"gold-sarcastic, own call sarcastic, literal Positive",271,265
+L6,"sarcastic Neu+Pos, own call sarcastic, literal Positive",158,153
