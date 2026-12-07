@@ -1,0 +1,94 @@
+{
+  "written": "2026-12-08T01:18",
+  "frozen_date": "2026-11-24T22:55",
+  "eval": "C2",
+  "n_comments": 1000,
+  "git_commit": "",
+  "complete": true,
+  "runs": {
+    "L1": {
+      "run_id": "l1_test_main",
+      "expected": 1000.0,
+      "predictions": 1000.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.12510590000000002
+    },
+    "L2": {
+      "run_id": "l2_test_main",
+      "expected": 1000.0,
+      "predictions": 1000.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.30106654000000005
+    },
+    "L3": {
+      "run_id": "l3_test_main_k8",
+      "expected": 1000.0,
+      "predictions": 1000.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.5675356600000001
+    },
+    "L4": {
+      "run_id": "l4_test_main_k8",
+      "expected": 1000.0,
+      "predictions": 1000.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 2.19422492
+    },
+    "L6": {
+      "run_id": "l6_test_main_k8",
+      "expected": 400.0,
+      "predictions": 400.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.84682192
+    },
+    "A1": {
+      "run_id": "a1_test_main_k8",
+      "expected": 400.0,
+      "predictions": 400.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.25274716
+    },
+    "HY1 s42": {
+      "run_id": "hy1_test_main_k8_s42",
+      "expected": 388.0,
+      "predictions": 388.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.8311618000000001
+    },
+    "HY1 s43": {
+      "run_id": "hy1_test_main_k8_s43",
+      "expected": 415.0,
+      "predictions": 415.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.1308218
+    },
+    "HY1 s44": {
+      "run_id": "hy1_test_main_k8_s44",
+      "expected": 395.0,
+      "predictions": 395.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.06638536
+    },
+    "HY3 s42": {
+      "run_id": "hy3_test_main_k8_s42",
+      "expected": 388.0,
+      "predictions": 388.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.21539718000000002
+    },
+    "HY3 s43": {
+      "run_id": "hy3_test_main_k8_s43",
+      "expected": 415.0,
+      "predictions": 415.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.033840440000000006
+    },
+    "HY3 s44": {
+      "run_id": "hy3_test_main_k8_s44",
+      "expected": 395.0,
+      "predictions": 395.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.01722224
+    }
+  }
+}

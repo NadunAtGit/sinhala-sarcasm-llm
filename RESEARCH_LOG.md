@@ -141,3 +141,10 @@ Entries up to 2026-11-25 were compiled on 2026-11-26 from notebook log cells and
 
 ### 2026-11-27 · Release plan
 - The development repository stays private (its history contains the LLM caches). Prompts, configurations, code and predictions will be released in a new public repository without the development history. Corpus release terms: [TO CONFIRM]. Rationale fields in predictions quote comment text: [TO DECIDE whether to strip them].
+
+## 2026-12-08 · Test runs (notebook 11, mode test)
+- Frozen design 2026-11-24T22:55; all frozen-design checks PASS; eval C2 (1,000 comments); split test; run set 'main'; k = 8.
+- Conditions this session: HY1, L4, L6, HY3, L3, L2, L1, A1; session spend $3.93 (cap $6.00).
+- Completeness: L1 1000/1000, L2 1000/1000, L3 1000/1000, L4 1000/1000, L6 400/400, A1 400/400, HY1 s42 388/388, HY1 s43 415/415, HY1 s44 395/395, HY3 s42 388/388, HY3 s43 415/415, HY3 s44 395/395.
+- Parse: L1 100.0%, L2 100.0%, L3 100.0%, L4 100.0%, L6 100.0%, A1 100.0%, HY1 s42 100.0%, HY1 s43 100.0%, HY1 s44 100.0%, HY3 s42 100.0%, HY3 s43 100.0%, HY3 s44 100.0%.
+- No scores computed in this notebook.
