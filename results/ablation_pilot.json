@@ -1,0 +1,38 @@
+{
+  "written": "2026-12-07T23:47",
+  "addendum_sha256_16": "95d5152ed4227935",
+  "prompt_versions": {
+    "B": "215892972d35",
+    "C": "021e2650bbb5"
+  },
+  "n_items": {
+    "L4B": 180,
+    "L4C": 180,
+    "HY1B s42": 151,
+    "HY1B s43": 167,
+    "HY1B s44": 162,
+    "HY1C s42": 151,
+    "HY1C s43": 167,
+    "HY1C s44": 162
+  },
+  "parse_ok": {
+    "L4B": 1.0,
+    "L4C": 1.0,
+    "HY1B s42": 1.0,
+    "HY1B s43": 1.0,
+    "HY1B s44": 1.0,
+    "HY1C s42": 1.0,
+    "HY1C s43": 1.0,
+    "HY1C s44": 1.0
+  },
+  "per_item_usd": {
+    "L4B": 0.0019376782222222221,
+    "L4C": 0.0019629415555555553,
+    "HY1B": 0.0019051332083333335,
+    "HY1C": 0.0019306830833333334
+  },
+  "spend_usd": 0.9085,
+  "complete": true,
+  "gate_pass": true,
+  "note": "addendum K4: no pilot scores computed; B and C both go to the test set"
+}
