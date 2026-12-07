@@ -1,0 +1,7 @@
+contrast,point,ci_low,ci_high,p_one_sided
+"L4B − L4 · Negative over-prediction, sarcastic Neutral+Positive",0.0,-0.03781569384510559,0.033333333333333326,0.5486
+"L4C − L4 · Negative over-prediction, sarcastic Neutral+Positive",-0.004201680672268893,-0.037433655791223465,0.03910614525139666,0.456
+"L4B − L4 · Negative over-prediction, sarcastic Neutral",0.01666666666666672,-0.023255813953488413,0.057851239669421406,0.8488
+"L4C − L4 · Negative over-prediction, sarcastic Neutral",0.050000000000000044,-0.013988476312419944,0.1235955056179775,0.9521
+"L4B − L4 · Negative over-prediction, sarcastic Positive",-0.016949152542372947,-0.08641975308641969,0.03125306372549015,0.3073
+"L4C − L4 · Negative over-prediction, sarcastic Positive",-0.05932203389830515,-0.10344827586206895,-0.010638297872340496,0.0172
