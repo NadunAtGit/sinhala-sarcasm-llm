@@ -1,0 +1,5 @@
+{% include "_examples.md.j2" %}
+{% include "_target.md.j2" %}{% if oracle is not none %}{% with sarcastic=oracle %}{% include "oracle_note.md.j2" %}{% endwith %}{% endif %}
+## Your task: LITERAL meaning only
+Judge the literal, context-free sentiment of the comment's wording. Ignore sarcasm and intent.
+Return JSON: {"literal_sentiment": "negative|neutral|positive", "confidence": <0-1>, "evidence": [<example ids you relied on>], "reason": "<= 40 words"}

@@ -1,0 +1,62 @@
+{
+  "rule": "train only; one per sarcasm x sentiment cell; script per cell as CELL_SCRIPT; comment 15-200 chars; caption 1-300 chars; random_state=42",
+  "cell_script": {
+    "1_negative": "sinhala",
+    "0_negative": "latin",
+    "1_neutral": "latin",
+    "0_neutral": "mixed",
+    "1_positive": "mixed",
+    "0_positive": "sinhala"
+  },
+  "notes": [],
+  "examples": [
+    {
+      "id": "P545C40",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "Sinhala script",
+      "is_sarcastic": 1,
+      "sentiment": "negative"
+    },
+    {
+      "id": "P358C57",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "Latin script (Singlish or English)",
+      "is_sarcastic": 0,
+      "sentiment": "negative"
+    },
+    {
+      "id": "P742C43",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "Latin script (Singlish or English)",
+      "is_sarcastic": 1,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "P39C71",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "mixed Sinhala and Latin script",
+      "is_sarcastic": 0,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "P532C23",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "mixed Sinhala and Latin script",
+      "is_sarcastic": 1,
+      "sentiment": "positive"
+    },
+    {
+      "id": "P755C12",
+      "text": "[withheld: training comment text, available under restricted access by id]",
+      "context": "[withheld: training comment text, available under restricted access by id]",
+      "script_label": "Sinhala script",
+      "is_sarcastic": 0,
+      "sentiment": "positive"
+    }
+  ]
+}

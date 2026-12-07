@@ -1,0 +1,37 @@
+{
+  "source_prompt_version": "35374b1317dc",
+  "variants": {
+    "B": {
+      "dir": "prompts_B",
+      "version": "215892972d35",
+      "changed_files": [
+        "_agent_rules.md.j2",
+        "_rules.md.j2",
+        "agents/intent.md.j2"
+      ],
+      "sha256_16": {
+        "_agent_rules.md.j2": "ac506cebd40580e3",
+        "_rules.md.j2": "b307bceea7c81e47",
+        "agents/intent.md.j2": "d1823f3540cf5351"
+      }
+    },
+    "C": {
+      "dir": "prompts_C",
+      "version": "021e2650bbb5",
+      "changed_files": [
+        "_agent_rules.md.j2",
+        "_rules.md.j2",
+        "agents/intent.md.j2",
+        "agents/synthesis.md.j2",
+        "system.md.j2"
+      ],
+      "sha256_16": {
+        "_agent_rules.md.j2": "789d06e70dbfe0db",
+        "_rules.md.j2": "80415f6bee85a30c",
+        "agents/intent.md.j2": "537318f089ba8e5e",
+        "agents/synthesis.md.j2": "457aac0fdb4fbde0",
+        "system.md.j2": "65d561c5b864c937"
+      }
+    }
+  }
+}

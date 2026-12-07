@@ -1,0 +1,12 @@
+ITEM TO ANNOTATE
+Script: {{ item.script_label }}
+Caption: {{ item.context }}
+Comment: {{ item.text }}
+{% if note %}
+Note: {{ note }}
+{% endif %}
+THREE SPECIALIST ANALYSES of this comment (they may disagree; weigh their evidence, not their votes):
+{% for a in agents %}
+[{{ a.dimension }}] {{ a.text }}
+{% endfor %}
+Reconcile the analyses using the decision procedure and return only the final JSON object. In evidence_ids, list only example ids that the specialists cited and that informed your decision.
