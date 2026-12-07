@@ -1,0 +1,65 @@
+{
+  "written": "2026-12-08T02:29",
+  "eval": "C2",
+  "n_comments": 1000,
+  "git_commit": "",
+  "complete": true,
+  "runs": {
+    "L4B": {
+      "run_id": "l4b_test_main_k8",
+      "expected": 400.0,
+      "predictions": 400.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.8449101000000001
+    },
+    "L4C": {
+      "run_id": "l4c_test_main_k8",
+      "expected": 400.0,
+      "predictions": 400.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.85507168
+    },
+    "HY1B s42": {
+      "run_id": "hy1b_test_main_k8_s42",
+      "expected": 388.0,
+      "predictions": 388.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.83247876
+    },
+    "HY1B s43": {
+      "run_id": "hy1b_test_main_k8_s43",
+      "expected": 415.0,
+      "predictions": 415.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.13112502
+    },
+    "HY1B s44": {
+      "run_id": "hy1b_test_main_k8_s44",
+      "expected": 395.0,
+      "predictions": 395.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.0665621
+    },
+    "HY1C s42": {
+      "run_id": "hy1c_test_main_k8_s42",
+      "expected": 388.0,
+      "predictions": 388.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.84222524
+    },
+    "HY1C s43": {
+      "run_id": "hy1c_test_main_k8_s43",
+      "expected": 415.0,
+      "predictions": 415.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.13272611999999998
+    },
+    "HY1C s44": {
+      "run_id": "hy1c_test_main_k8_s44",
+      "expected": 395.0,
+      "predictions": 395.0,
+      "parse_ok": 1.0,
+      "usd (new calls)": 0.06732758000000001
+    }
+  }
+}
