@@ -20,3 +20,9 @@ data/embeddings/
 # LLM response caches (contain corpus text)
 data/cache/
 cache/
+
+results/pii_review_list.csv
+results/memorisation_probe_items.csv
+results/error_analysis_*/review_*
+docs/lit_review/*.pdf
+_to_delete/
