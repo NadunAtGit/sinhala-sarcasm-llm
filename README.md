@@ -1,3 +1,11 @@
+# Detect, then reason? Hybrid encoder–LLM routing for sarcasm-aware sentiment in Sinhala and Singlish
+
+Code, prompts, frozen configurations and model outputs for the study.
+The design freeze is tagged `v1.0-frozen`.
+
+- **Data:** see [`data_release/`](data_release/README.md). No comment text is included; comment texts are available under restricted access.
+- **Licences:** code under MIT (`LICENSE`); data in `data_release/` under CC BY 4.0.
+
 \### Research Questions
 
 
