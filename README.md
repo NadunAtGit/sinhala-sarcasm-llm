@@ -31,5 +31,5 @@ To address the detection–resolution gap and fulfill the research aim of resolv
 
 
 
-Specifically, RQ1 evaluates the standalone LLM reasoning framework, RQ2 assesses the hybrid encoder–LLM architecture, RQ3 isolates individual reasoning components and oracle controls, and RQ4 investigates the mitigation of Negative over-prediction errors across script strata. The hypotheses derived from these questions are stated in Chapter 3.
+Specifically, RQ1 evaluates the standalone LLM reasoning framework, RQ2 assesses the hybrid encoder–LLM architecture, RQ3 isolates individual reasoning components and oracle controls, and RQ4 investigates the mitigation of Negative over-prediction errors across script strata. The hypotheses derived from these questions, and their outcomes, are reported in the article.
 

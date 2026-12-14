@@ -1,0 +1,12 @@
+{
+  "title": "Data and code for: Detect, then reason? A pre-registered evaluation of hybrid encoder-LLM routing for sarcasm-aware sentiment in Sinhala and Singlish",
+  "upload_type": "software",
+  "description": "Code, prompts, frozen configurations, annotation labels, evaluation-subset identifiers and model predictions for the study. The data_release folder reproduces every table and figure from the model outputs. Comment and caption texts are user-generated Facebook content and are not included; they are available for non-commercial research use under restricted access, as described in the article's Data Availability statement. Code is licensed under MIT; the files in data_release are licensed under CC BY 4.0.",
+  "creators": [
+    {"name": "Sooriyaarachchi, Nadun", "affiliation": "Department of Industrial Management, Faculty of Science, University of Kelaniya, Sri Lanka"},
+    {"name": "Wijayasiriwardhane, Thareendhra", "affiliation": "Department of Industrial Management, Faculty of Science, University of Kelaniya, Sri Lanka"}
+  ],
+  "license": "MIT",
+  "keywords": ["sarcasm", "sentiment analysis", "Sinhala", "Singlish", "code-mixed", "large language models", "XLM-RoBERTa", "pre-registration"],
+  "language": "eng"
+}
