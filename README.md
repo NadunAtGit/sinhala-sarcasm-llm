@@ -4,6 +4,7 @@ Code, prompts, frozen configurations and model outputs for the study.
 The design freeze is tagged `v1.0-frozen`.
 
 - **Data:** see [`data_release/`](data_release/README.md). No comment text is included; comment texts are available under restricted access.
+- **History note:** on 14 December 2026 the git history was rewritten to remove comment text, notebook outputs and review files. Commit dates and order are unchanged, but commit hashes changed: hashes quoted inside `FROZEN.json`, `RESEARCH_LOG.md` and the addenda refer to the original history. The freeze commit is marked by the tag `v1.0-frozen`.
 - **Licences:** code under MIT (`LICENSE`); data in `data_release/` under CC BY 4.0.
 
 \### Research Questions
